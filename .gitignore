@@ -1,0 +1,13 @@
+# Environment variables — never commit this
+.env
+ 
+# Dependencies
+node_modules/
+ 
+# Excel file (contains business data)
+shadowfax_pincodes.xlsx
+ 
+# OS files
+.DS_Store
+Thumbs.db
+ 
